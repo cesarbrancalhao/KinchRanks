@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-11 00:46:09",
+  "generated_at": "2026-12-11 22:55:35",
   "podiums": [
     {
       "wca_id": "2013WALL03",
