@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-11 22:55:35",
+  "generated_at": "2026-12-12 21:37:07",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -81,18 +81,18 @@ var STATS_DATA = {
       "rank": 1
     },
     {
+      "wca_id": "2016KOLA02",
+      "name": "Tymon Kolasiński",
+      "country": "Poland",
+      "value": 4,
+      "rank": 2
+    },
+    {
       "wca_id": "2016CHAP04",
       "name": "Stanley Chapel",
       "country": "United States",
       "value": 4,
       "rank": 2
-    },
-    {
-      "wca_id": "2016KOLA02",
-      "name": "Tymon Kolasiński",
-      "country": "Poland",
-      "value": 3,
-      "rank": 3
     },
     {
       "wca_id": "2015CHER07",
@@ -293,32 +293,32 @@ var STATS_DATA = {
       "rank": 11
     },
     {
+      "wca_id": "2016KOLA02",
+      "name": "Tymon Kolasiński",
+      "country": "Poland",
+      "value": 17,
+      "rank": 11
+    },
+    {
       "wca_id": "2003HARD01",
       "name": "Chris Hardwick",
       "country": "United States",
       "value": 16,
-      "rank": 12
+      "rank": 13
     },
     {
       "wca_id": "2007COHE01",
       "name": "Dan Cohen",
       "country": "United States",
       "value": 16,
-      "rank": 12
-    },
-    {
-      "wca_id": "2016KOLA02",
-      "name": "Tymon Kolasiński",
-      "country": "Poland",
-      "value": 16,
-      "rank": 12
+      "rank": 13
     },
     {
       "wca_id": "2015CHER07",
       "name": "Tommy Cherry",
       "country": "United States",
       "value": 16,
-      "rank": 12
+      "rank": 13
     },
     {
       "wca_id": "2007ENDR01",
@@ -417,7 +417,7 @@ var STATS_DATA = {
       "wca_id": "2010ROSE03",
       "name": "Dennis Rosero",
       "country": "Colombia",
-      "value": 19739,
+      "value": 19789,
       "rank": 9
     },
     {
@@ -447,7 +447,7 @@ var STATS_DATA = {
       "wca_id": "2010ROSE03",
       "name": "Dennis Rosero",
       "country": "Colombia",
-      "value": 417,
+      "value": 418,
       "rank": 3
     },
     {
@@ -455,7 +455,7 @@ var STATS_DATA = {
       "name": "Eduard Esteban García Domínguez",
       "country": "Colombia",
       "value": 417,
-      "rank": 3
+      "rank": 4
     },
     {
       "wca_id": "2013WALL03",
@@ -468,7 +468,7 @@ var STATS_DATA = {
       "wca_id": "2009ZHEN11",
       "name": "Ming Zheng (郑鸣)",
       "country": "China",
-      "value": 369,
+      "value": 370,
       "rank": 6
     },
     {
@@ -524,7 +524,7 @@ var STATS_DATA = {
       "wca_id": "2015ZHUA01",
       "name": "Glen Goh Wee Zhuan (吴洧全)",
       "country": "Singapore",
-      "value": 307,
+      "value": 308,
       "rank": 14
     },
     {
@@ -540,7 +540,7 @@ var STATS_DATA = {
       {
         "wca_id": "2010ROSE03",
         "name": "Dennis Rosero",
-        "value": 393,
+        "value": 394,
         "rank": 1
       },
       {
@@ -2834,13 +2834,13 @@ var STATS_DATA = {
       {
         "wca_id": "2010JUNL02",
         "name": "Leow Yi Jun (廖艺畯)",
-        "value": 77,
+        "value": 78,
         "rank": 1
       },
       {
         "wca_id": "2009JUNW01",
         "name": "Wang Junwen (王俊文)",
-        "value": 76,
+        "value": 77,
         "rank": 2
       },
       {
@@ -2852,25 +2852,25 @@ var STATS_DATA = {
       {
         "wca_id": "2016HUNG08",
         "name": "Lim Hung (林弘)",
-        "value": 66,
-        "rank": 4
+        "value": 67,
+        "rank": 3
       },
       {
         "wca_id": "2015ZHUA01",
         "name": "Glen Goh Wee Zhuan (吴洧全)",
-        "value": 66,
-        "rank": 4
+        "value": 67,
+        "rank": 3
       },
       {
         "wca_id": "2016DICK03",
         "name": "Eng Dickson (黄迪胜)",
-        "value": 64,
+        "value": 65,
         "rank": 6
       },
       {
         "wca_id": "2010SYAH03",
         "name": "Muhammad Syahmi",
-        "value": 61,
+        "value": 62,
         "rank": 7
       },
       {
@@ -2882,7 +2882,7 @@ var STATS_DATA = {
       {
         "wca_id": "2015QUAN03",
         "name": "Ng Jia Quan (黄佳铨)",
-        "value": 58,
+        "value": 59,
         "rank": 9
       },
       {
