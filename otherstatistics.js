@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-12 21:37:07",
+  "generated_at": "2026-12-13 20:59:59",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -468,7 +468,7 @@ var STATS_DATA = {
       "wca_id": "2009ZHEN11",
       "name": "Ming Zheng (郑鸣)",
       "country": "China",
-      "value": 370,
+      "value": 371,
       "rank": 6
     },
     {
@@ -824,7 +824,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016ZENK01",
         "name": "Viktor Zenk",
-        "value": 127,
+        "value": 128,
         "rank": 7
       },
       {
@@ -842,7 +842,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016HAND04",
         "name": "Rasmus Händén",
-        "value": 109,
+        "value": 110,
         "rank": 10
       }
     ],
@@ -3088,20 +3088,20 @@ var STATS_DATA = {
       {
         "wca_id": "2017TEIC01",
         "name": "Cyril Teichmann",
-        "value": 64,
+        "value": 65,
         "rank": 2
       },
       {
         "wca_id": "2014QUYN02",
         "name": "Tomáš Nguyen",
-        "value": 60,
+        "value": 61,
         "rank": 3
       },
       {
         "wca_id": "2022KORI01",
         "name": "Adam Kořínek",
         "value": 60,
-        "rank": 3
+        "rank": 4
       },
       {
         "wca_id": "2017KUPR02",
