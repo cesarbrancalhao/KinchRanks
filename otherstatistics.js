@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-15 00:33:36",
+  "generated_at": "2026-12-16 01:58:08",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -489,7 +489,7 @@ var STATS_DATA = {
       "wca_id": "2010GRAC02",
       "name": "Fabio Bini Graciose",
       "country": "Brazil",
-      "value": 356,
+      "value": 357,
       "rank": 9
     },
     {
@@ -664,13 +664,13 @@ var STATS_DATA = {
       {
         "wca_id": "2010GRAC02",
         "name": "Fabio Bini Graciose",
-        "value": 345,
+        "value": 346,
         "rank": 1
       },
       {
         "wca_id": "2016SATO01",
         "name": "Caio Hideaki Sato",
-        "value": 171,
+        "value": 172,
         "rank": 2
       },
       {
@@ -718,7 +718,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016CARD06",
         "name": "Felipe Cardim",
-        "value": 85,
+        "value": 86,
         "rank": 10
       }
     ],
@@ -3268,7 +3268,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016OLZI01",
         "name": "Myagmardorj Ulziijargal (Өлзийжаргал Мягмардорж)",
-        "value": 58,
+        "value": 59,
         "rank": 1
       },
       {
@@ -3280,43 +3280,43 @@ var STATS_DATA = {
       {
         "wca_id": "2018GANB02",
         "name": "Maralgoo Ganbold (Ганболд Маралгоо)",
-        "value": 43,
+        "value": 44,
         "rank": 3
       },
       {
         "wca_id": "2016OTGO01",
         "name": "Orgil Otgonbayar (Отгонбаяр Оргил)",
-        "value": 42,
+        "value": 43,
         "rank": 4
       },
       {
         "wca_id": "2022ERDE06",
         "name": "Ariunsaikhan Erdenebileg",
-        "value": 38,
+        "value": 39,
         "rank": 5
       },
       {
         "wca_id": "2018BATS01",
         "name": "Buyantogtokh Batsaikhan (Батсайхан Буянтогтох)",
-        "value": 37,
+        "value": 38,
         "rank": 6
       },
       {
         "wca_id": "2017ENKH01",
         "name": "Amarsanaa Enkhbaatar",
-        "value": 32,
+        "value": 33,
         "rank": 7
       },
       {
         "wca_id": "2017SORO05",
         "name": "Bilguuntamir Soronzontugs (Соронзонтөгс Билгүүнтамир)",
-        "value": 32,
+        "value": 33,
         "rank": 7
       },
       {
         "wca_id": "2017BAYA02",
         "name": "Uuganbayar Bayalagnasan (Баялагнасан Ууганбаяр)",
-        "value": 32,
+        "value": 33,
         "rank": 7
       },
       {
