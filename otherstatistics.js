@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-17 12:27:40",
+  "generated_at": "2026-12-18 12:03:37",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -2158,25 +2158,25 @@ var STATS_DATA = {
       {
         "wca_id": "2013PANT01",
         "name": "Mihnea Andrei Panţu",
-        "value": 64,
+        "value": 65,
         "rank": 2
+      },
+      {
+        "wca_id": "2023STAN09",
+        "name": "Radu Mihai Stan",
+        "value": 60,
+        "rank": 3
       },
       {
         "wca_id": "2013VASI02",
         "name": "Vasile Dan",
         "value": 59,
-        "rank": 3
-      },
-      {
-        "wca_id": "2023STAN09",
-        "name": "Radu Mihai Stan",
-        "value": 59,
-        "rank": 3
+        "rank": 4
       },
       {
         "wca_id": "2021CHEL01",
         "name": "Ianis Costin Chele",
-        "value": 57,
+        "value": 58,
         "rank": 5
       },
       {
@@ -2206,7 +2206,7 @@ var STATS_DATA = {
       {
         "wca_id": "2019STEL01",
         "name": "Serban Stelian",
-        "value": 50,
+        "value": 51,
         "rank": 10
       }
     ],
