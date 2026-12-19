@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-18 12:03:37",
+  "generated_at": "2026-12-19 11:32:21",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -496,7 +496,7 @@ var STATS_DATA = {
       "wca_id": "2009PROV01",
       "name": "Matteo Provasi",
       "country": "Italy",
-      "value": 352,
+      "value": 353,
       "rank": 10
     },
     {
@@ -1036,7 +1036,7 @@ var STATS_DATA = {
       {
         "wca_id": "2009PROV01",
         "name": "Matteo Provasi",
-        "value": 198,
+        "value": 199,
         "rank": 1
       },
       {
@@ -1048,7 +1048,7 @@ var STATS_DATA = {
       {
         "wca_id": "2012CANT02",
         "name": "Simone Cantarelli",
-        "value": 166,
+        "value": 167,
         "rank": 3
       },
       {
@@ -1060,37 +1060,37 @@ var STATS_DATA = {
       {
         "wca_id": "2012CAPP01",
         "name": "Gabriele Cappelletti",
-        "value": 100,
+        "value": 101,
         "rank": 5
       },
       {
         "wca_id": "2014RAPO01",
         "name": "Tommaso Raposio",
-        "value": 91,
+        "value": 92,
         "rank": 6
       },
       {
         "wca_id": "2014MAUR06",
         "name": "Lorenzo Mauro",
-        "value": 91,
+        "value": 92,
         "rank": 6
       },
       {
         "wca_id": "2019SART01",
         "name": "Daniel Sartori",
-        "value": 90,
+        "value": 91,
         "rank": 8
       },
       {
         "wca_id": "2012NICO02",
         "name": "Alessandro Nicolì",
-        "value": 85,
+        "value": 86,
         "rank": 9
       },
       {
         "wca_id": "2012PLAC01",
         "name": "Gianluca Placenti",
-        "value": 85,
+        "value": 86,
         "rank": 9
       }
     ],
@@ -2644,6 +2644,68 @@ var STATS_DATA = {
         "rank": 10
       }
     ],
+    "Ireland": [
+      {
+        "wca_id": "2017TIMM01",
+        "name": "Ben Timmons",
+        "value": 85,
+        "rank": 1
+      },
+      {
+        "wca_id": "2015HENN02",
+        "name": "Mary Hennessy",
+        "value": 79,
+        "rank": 2
+      },
+      {
+        "wca_id": "2019TIMM01",
+        "name": "Kevin Timmons",
+        "value": 73,
+        "rank": 3
+      },
+      {
+        "wca_id": "2017KELL08",
+        "name": "Simon Kelly",
+        "value": 72,
+        "rank": 4
+      },
+      {
+        "wca_id": "2023DOWL01",
+        "name": "Lucas Patrick Dowling",
+        "value": 72,
+        "rank": 4
+      },
+      {
+        "wca_id": "2019CARE02",
+        "name": "William Carey",
+        "value": 65,
+        "rank": 6
+      },
+      {
+        "wca_id": "2012BEAH01",
+        "name": "Ciarán Beahan",
+        "value": 62,
+        "rank": 7
+      },
+      {
+        "wca_id": "2017OTOO03",
+        "name": "Seán O\\'Toole",
+        "value": 61,
+        "rank": 8
+      },
+      {
+        "wca_id": "2016BEAU03",
+        "name": "Maria Beausang",
+        "value": 60,
+        "rank": 9
+      },
+      {
+        "wca_id": "2022CORR06",
+        "name": "Jack Corr",
+        "value": 59,
+        "rank": 10
+      }
+    ],
     "Hungary": [
       {
         "wca_id": "2008VARG01",
@@ -2703,68 +2765,6 @@ var STATS_DATA = {
         "wca_id": "2022SZAB03",
         "name": "Dávid Szabó",
         "value": 48,
-        "rank": 10
-      }
-    ],
-    "Ireland": [
-      {
-        "wca_id": "2017TIMM01",
-        "name": "Ben Timmons",
-        "value": 84,
-        "rank": 1
-      },
-      {
-        "wca_id": "2015HENN02",
-        "name": "Mary Hennessy",
-        "value": 79,
-        "rank": 2
-      },
-      {
-        "wca_id": "2019TIMM01",
-        "name": "Kevin Timmons",
-        "value": 72,
-        "rank": 3
-      },
-      {
-        "wca_id": "2017KELL08",
-        "name": "Simon Kelly",
-        "value": 71,
-        "rank": 4
-      },
-      {
-        "wca_id": "2023DOWL01",
-        "name": "Lucas Patrick Dowling",
-        "value": 71,
-        "rank": 4
-      },
-      {
-        "wca_id": "2019CARE02",
-        "name": "William Carey",
-        "value": 64,
-        "rank": 6
-      },
-      {
-        "wca_id": "2012BEAH01",
-        "name": "Ciarán Beahan",
-        "value": 61,
-        "rank": 7
-      },
-      {
-        "wca_id": "2017OTOO03",
-        "name": "Seán O\\'Toole",
-        "value": 60,
-        "rank": 8
-      },
-      {
-        "wca_id": "2016BEAU03",
-        "name": "Maria Beausang",
-        "value": 59,
-        "rank": 9
-      },
-      {
-        "wca_id": "2019BURK05",
-        "name": "Rían Burke",
-        "value": 58,
         "rank": 10
       }
     ],
