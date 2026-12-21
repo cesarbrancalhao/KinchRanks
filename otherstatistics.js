@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-20 11:43:23",
+  "generated_at": "2026-12-21 14:17:36",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -12,7 +12,7 @@ var STATS_DATA = {
       "wca_id": "2013EGDA02",
       "name": "Martin Vædele Egdal",
       "country": "Denmark",
-      "value": 1560,
+      "value": 1568,
       "rank": 2
     },
     {
@@ -33,7 +33,7 @@ var STATS_DATA = {
       "wca_id": "2017GARR05",
       "name": "Luke Garrett",
       "country": "United States",
-      "value": 1391,
+      "value": 1394,
       "rank": 5
     },
     {
@@ -112,13 +112,6 @@ var STATS_DATA = {
       "wca_id": "2021ZAJD03",
       "name": "Teodor Zajder",
       "country": "Poland",
-      "value": 1,
-      "rank": 6
-    },
-    {
-      "wca_id": "2016FEIS01",
-      "name": "Sujan Feist",
-      "country": "United States",
       "value": 1,
       "rank": 6
     },
@@ -210,6 +203,13 @@ var STATS_DATA = {
       "wca_id": "2016RACI03",
       "name": "Riccardo Raciti",
       "country": "Italy",
+      "value": 1,
+      "rank": 6
+    },
+    {
+      "wca_id": "2022BROW01",
+      "name": "Jacob Sherwen Brown",
+      "country": "United Kingdom",
       "value": 1,
       "rank": 6
     }
@@ -386,24 +386,24 @@ var STATS_DATA = {
       "rank": 4
     },
     {
+      "wca_id": "2017GARR05",
+      "name": "Luke Garrett",
+      "country": "United States",
+      "value": 20564,
+      "rank": 5
+    },
+    {
       "wca_id": "2011EDUA01",
       "name": "Eduard Esteban García Domínguez",
       "country": "Colombia",
       "value": 20531,
-      "rank": 5
+      "rank": 6
     },
     {
       "wca_id": "2008BARA01",
       "name": "Bence Barát",
       "country": "Hungary",
       "value": 20515,
-      "rank": 6
-    },
-    {
-      "wca_id": "2017GARR05",
-      "name": "Luke Garrett",
-      "country": "United States",
-      "value": 20504,
       "rank": 7
     },
     {
@@ -433,7 +433,7 @@ var STATS_DATA = {
       "wca_id": "2020DWOR01",
       "name": "Kacper Paweł Dworak",
       "country": "Poland",
-      "value": 432,
+      "value": 433,
       "rank": 1
     },
     {
@@ -517,7 +517,7 @@ var STATS_DATA = {
       "wca_id": "2017GARR05",
       "name": "Luke Garrett",
       "country": "United States",
-      "value": 325,
+      "value": 326,
       "rank": 13
     },
     {
@@ -608,7 +608,7 @@ var STATS_DATA = {
       {
         "wca_id": "2020DWOR01",
         "name": "Kacper Paweł Dworak",
-        "value": 280,
+        "value": 281,
         "rank": 2
       },
       {
@@ -630,16 +630,16 @@ var STATS_DATA = {
         "rank": 5
       },
       {
-        "wca_id": "2011SZAT01",
-        "name": "Wojciech Szatanowski",
-        "value": 200,
+        "wca_id": "2013TOKA01",
+        "name": "Piotr Tokarski",
+        "value": 201,
         "rank": 6
       },
       {
-        "wca_id": "2013TOKA01",
-        "name": "Piotr Tokarski",
+        "wca_id": "2011SZAT01",
+        "name": "Wojciech Szatanowski",
         "value": 200,
-        "rank": 6
+        "rank": 7
       },
       {
         "wca_id": "2013OLSZ02",
@@ -738,7 +738,7 @@ var STATS_DATA = {
       {
         "wca_id": "2017GARR05",
         "name": "Luke Garrett",
-        "value": 320,
+        "value": 321,
         "rank": 3
       },
       {
@@ -760,28 +760,28 @@ var STATS_DATA = {
         "rank": 6
       },
       {
-        "wca_id": "2016KELL12",
-        "name": "Simon Kellum",
-        "value": 263,
+        "wca_id": "2017RICH02",
+        "name": "Braden Richards",
+        "value": 264,
         "rank": 7
       },
       {
-        "wca_id": "2017RICH02",
-        "name": "Braden Richards",
+        "wca_id": "2016KELL12",
+        "name": "Simon Kellum",
         "value": 263,
-        "rank": 7
+        "rank": 8
       },
       {
         "wca_id": "2013DICK01",
         "name": "Matthew Dickman",
-        "value": 253,
+        "value": 254,
         "rank": 9
       },
       {
         "wca_id": "2013JOHN10",
         "name": "Brian Johnson",
         "value": 253,
-        "rank": 9
+        "rank": 10
       }
     ],
     "Sweden": [
@@ -812,7 +812,7 @@ var STATS_DATA = {
       {
         "wca_id": "2023HULT01",
         "name": "Dante Tellechea Hultmark",
-        "value": 135,
+        "value": 136,
         "rank": 5
       },
       {
@@ -824,13 +824,13 @@ var STATS_DATA = {
       {
         "wca_id": "2016ZENK01",
         "name": "Viktor Zenk",
-        "value": 128,
+        "value": 129,
         "rank": 7
       },
       {
         "wca_id": "2023FLOD01",
         "name": "Erland Flodman",
-        "value": 127,
+        "value": 128,
         "rank": 8
       },
       {
@@ -1028,7 +1028,7 @@ var STATS_DATA = {
       {
         "wca_id": "2017CARI02",
         "name": "Ivan Keith Cariaga",
-        "value": 91,
+        "value": 92,
         "rank": 10
       }
     ],
@@ -1356,16 +1356,16 @@ var STATS_DATA = {
         "rank": 2
       },
       {
-        "wca_id": "2015SALO01",
-        "name": "Álvaro Aguilar Salobreña",
+        "wca_id": "2013GARC08",
+        "name": "Jesús Lindo García",
         "value": 132,
         "rank": 3
       },
       {
-        "wca_id": "2013GARC08",
-        "name": "Jesús Lindo García",
-        "value": 131,
-        "rank": 4
+        "wca_id": "2015SALO01",
+        "name": "Álvaro Aguilar Salobreña",
+        "value": 132,
+        "rank": 3
       },
       {
         "wca_id": "2010GARC02",
@@ -1382,7 +1382,7 @@ var STATS_DATA = {
       {
         "wca_id": "2015ANTO04",
         "name": "Manuel Prieto de Antón",
-        "value": 118,
+        "value": 119,
         "rank": 7
       },
       {
@@ -1392,23 +1392,23 @@ var STATS_DATA = {
         "rank": 8
       },
       {
-        "wca_id": "2013SANT13",
-        "name": "Sergio Torrijos Santano",
-        "value": 113,
+        "wca_id": "2014BARB07",
+        "name": "Francisco Montañés Barbudo",
+        "value": 114,
         "rank": 9
       },
       {
-        "wca_id": "2014BARB07",
-        "name": "Francisco Montañés Barbudo",
+        "wca_id": "2013SANT13",
+        "name": "Sergio Torrijos Santano",
         "value": 113,
-        "rank": 9
+        "rank": 10
       }
     ],
     "Canada": [
       {
         "wca_id": "2007STRO01",
         "name": "Sarah Strong",
-        "value": 162,
+        "value": 163,
         "rank": 1
       },
       {
@@ -1776,6 +1776,68 @@ var STATS_DATA = {
         "rank": 10
       }
     ],
+    "Netherlands": [
+      {
+        "wca_id": "2003BRUC01",
+        "name": "Ron van Bruchem",
+        "value": 131,
+        "rank": 1
+      },
+      {
+        "wca_id": "2003DENN01",
+        "name": "Ton Dennenbroek",
+        "value": 102,
+        "rank": 2
+      },
+      {
+        "wca_id": "2012VERS02",
+        "name": "Robin Verstraten",
+        "value": 88,
+        "rank": 3
+      },
+      {
+        "wca_id": "2015WITM01",
+        "name": "Mattheo de Wit",
+        "value": 88,
+        "rank": 3
+      },
+      {
+        "wca_id": "2007OEYM01",
+        "name": "Maria Oey",
+        "value": 82,
+        "rank": 5
+      },
+      {
+        "wca_id": "2012KASS01",
+        "name": "Daniël Kassab",
+        "value": 82,
+        "rank": 5
+      },
+      {
+        "wca_id": "2016VOSO01",
+        "name": "Olivier Vos",
+        "value": 80,
+        "rank": 7
+      },
+      {
+        "wca_id": "2016SMUL01",
+        "name": "Mika Smulders",
+        "value": 73,
+        "rank": 8
+      },
+      {
+        "wca_id": "2007VALK01",
+        "name": "Mats Valk",
+        "value": 71,
+        "rank": 9
+      },
+      {
+        "wca_id": "2017CHAN44",
+        "name": "Vincent Chan",
+        "value": 71,
+        "rank": 9
+      }
+    ],
     "Australia": [
       {
         "wca_id": "2009ZEMD01",
@@ -1836,68 +1898,6 @@ var STATS_DATA = {
         "name": "John Cook",
         "value": 105,
         "rank": 10
-      }
-    ],
-    "Netherlands": [
-      {
-        "wca_id": "2003BRUC01",
-        "name": "Ron van Bruchem",
-        "value": 130,
-        "rank": 1
-      },
-      {
-        "wca_id": "2003DENN01",
-        "name": "Ton Dennenbroek",
-        "value": 102,
-        "rank": 2
-      },
-      {
-        "wca_id": "2012VERS02",
-        "name": "Robin Verstraten",
-        "value": 87,
-        "rank": 3
-      },
-      {
-        "wca_id": "2015WITM01",
-        "name": "Mattheo de Wit",
-        "value": 87,
-        "rank": 3
-      },
-      {
-        "wca_id": "2007OEYM01",
-        "name": "Maria Oey",
-        "value": 82,
-        "rank": 5
-      },
-      {
-        "wca_id": "2012KASS01",
-        "name": "Daniël Kassab",
-        "value": 81,
-        "rank": 6
-      },
-      {
-        "wca_id": "2016VOSO01",
-        "name": "Olivier Vos",
-        "value": 79,
-        "rank": 7
-      },
-      {
-        "wca_id": "2016SMUL01",
-        "name": "Mika Smulders",
-        "value": 72,
-        "rank": 8
-      },
-      {
-        "wca_id": "2007VALK01",
-        "name": "Mats Valk",
-        "value": 71,
-        "rank": 9
-      },
-      {
-        "wca_id": "2017CHAN44",
-        "name": "Vincent Chan",
-        "value": 71,
-        "rank": 9
       }
     ],
     "Norway": [
@@ -3016,6 +3016,68 @@ var STATS_DATA = {
         "rank": 9
       }
     ],
+    "Czech Republic": [
+      {
+        "wca_id": "2018KRIZ01",
+        "name": "Jan Křížka",
+        "value": 69,
+        "rank": 1
+      },
+      {
+        "wca_id": "2017TEIC01",
+        "name": "Cyril Teichmann",
+        "value": 66,
+        "rank": 2
+      },
+      {
+        "wca_id": "2014QUYN02",
+        "name": "Tomáš Nguyen",
+        "value": 61,
+        "rank": 3
+      },
+      {
+        "wca_id": "2022KORI01",
+        "name": "Adam Kořínek",
+        "value": 60,
+        "rank": 4
+      },
+      {
+        "wca_id": "2017KUPR02",
+        "name": "Arseniy Kuprin",
+        "value": 56,
+        "rank": 5
+      },
+      {
+        "wca_id": "2023KREJ01",
+        "name": "Matyáš Krejcárek",
+        "value": 53,
+        "rank": 6
+      },
+      {
+        "wca_id": "2016BECK06",
+        "name": "Veronika Becková",
+        "value": 51,
+        "rank": 7
+      },
+      {
+        "wca_id": "2017FONS04",
+        "name": "Jan Fonš",
+        "value": 51,
+        "rank": 7
+      },
+      {
+        "wca_id": "2015FALD01",
+        "name": "Tadeáš Faldus",
+        "value": 50,
+        "rank": 9
+      },
+      {
+        "wca_id": "2015GROH02",
+        "name": "Matěj Grohmann",
+        "value": 49,
+        "rank": 10
+      }
+    ],
     "Venezuela": [
       {
         "wca_id": "2013CISN01",
@@ -3076,68 +3138,6 @@ var STATS_DATA = {
         "name": "Miguel González",
         "value": 25,
         "rank": 10
-      }
-    ],
-    "Czech Republic": [
-      {
-        "wca_id": "2018KRIZ01",
-        "name": "Jan Křížka",
-        "value": 68,
-        "rank": 1
-      },
-      {
-        "wca_id": "2017TEIC01",
-        "name": "Cyril Teichmann",
-        "value": 65,
-        "rank": 2
-      },
-      {
-        "wca_id": "2014QUYN02",
-        "name": "Tomáš Nguyen",
-        "value": 61,
-        "rank": 3
-      },
-      {
-        "wca_id": "2022KORI01",
-        "name": "Adam Kořínek",
-        "value": 60,
-        "rank": 4
-      },
-      {
-        "wca_id": "2017KUPR02",
-        "name": "Arseniy Kuprin",
-        "value": 56,
-        "rank": 5
-      },
-      {
-        "wca_id": "2023KREJ01",
-        "name": "Matyáš Krejcárek",
-        "value": 52,
-        "rank": 6
-      },
-      {
-        "wca_id": "2016BECK06",
-        "name": "Veronika Becková",
-        "value": 51,
-        "rank": 7
-      },
-      {
-        "wca_id": "2017FONS04",
-        "name": "Jan Fonš",
-        "value": 50,
-        "rank": 8
-      },
-      {
-        "wca_id": "2015GROH02",
-        "name": "Matěj Grohmann",
-        "value": 49,
-        "rank": 9
-      },
-      {
-        "wca_id": "2015FALD01",
-        "name": "Tadeáš Faldus",
-        "value": 49,
-        "rank": 9
       }
     ],
     "Israel": [
@@ -3578,7 +3578,7 @@ var STATS_DATA = {
       {
         "wca_id": "2013ZIRN01",
         "name": "Jānis Zirnis",
-        "value": 50,
+        "value": 51,
         "rank": 1
       },
       {
@@ -3588,28 +3588,28 @@ var STATS_DATA = {
         "rank": 2
       },
       {
-        "wca_id": "2017PIET01",
-        "name": "Kristiāns Pietkuns",
-        "value": 35,
+        "wca_id": "2022VUCE02",
+        "name": "Toms Edvards Vucens",
+        "value": 36,
         "rank": 3
       },
       {
-        "wca_id": "2022VUCE02",
-        "name": "Toms Edvards Vucens",
+        "wca_id": "2017PIET01",
+        "name": "Kristiāns Pietkuns",
         "value": 35,
-        "rank": 3
+        "rank": 4
+      },
+      {
+        "wca_id": "2017LEMB02",
+        "name": "Mikus Lembergs",
+        "value": 32,
+        "rank": 5
       },
       {
         "wca_id": "2018DREI02",
         "name": "Roberts Dreijers",
         "value": 32,
         "rank": 5
-      },
-      {
-        "wca_id": "2017LEMB02",
-        "name": "Mikus Lembergs",
-        "value": 31,
-        "rank": 6
       },
       {
         "wca_id": "2022KAMI02",
@@ -3632,8 +3632,8 @@ var STATS_DATA = {
       {
         "wca_id": "2018LIEN01",
         "name": "Kasparas Lienys",
-        "value": 26,
-        "rank": 10
+        "value": 27,
+        "rank": 8
       }
     ],
     "Guatemala": [
@@ -4100,61 +4100,61 @@ var STATS_DATA = {
       {
         "wca_id": "2015PAPA02",
         "name": "Kostas Papadopoulos",
-        "value": 38,
+        "value": 39,
         "rank": 1
       },
       {
         "wca_id": "2015MULO01",
         "name": "Iasonas Mylonas",
-        "value": 36,
+        "value": 37,
         "rank": 2
       },
       {
         "wca_id": "2022CHRI09",
         "name": "Panagiotis Christopoulos",
-        "value": 36,
+        "value": 37,
         "rank": 2
       },
       {
         "wca_id": "2017PRIG01",
         "name": "Vasilis Prigkos",
-        "value": 35,
+        "value": 36,
         "rank": 4
       },
       {
         "wca_id": "2018PANT04",
         "name": "Pantos Pantos",
-        "value": 34,
+        "value": 35,
         "rank": 5
       },
       {
         "wca_id": "2023NIKO07",
         "name": "Ilias Nikolaou",
-        "value": 32,
+        "value": 33,
         "rank": 6
       },
       {
         "wca_id": "2022IATR01",
         "name": "Thodoris Iatrou",
-        "value": 31,
+        "value": 32,
         "rank": 7
       },
       {
         "wca_id": "2023BOUR03",
         "name": "Spyros Bourntenis",
-        "value": 31,
+        "value": 32,
         "rank": 7
       },
       {
         "wca_id": "2016GRIG02",
         "name": "Giannis Grigoropoulos",
-        "value": 30,
+        "value": 31,
         "rank": 9
       },
       {
         "wca_id": "2022NTAL01",
         "name": "Ioannis Ntalis",
-        "value": 29,
+        "value": 30,
         "rank": 10
       }
     ],
@@ -4894,9 +4894,9 @@ var STATS_DATA = {
       "wca_id": "2021SPIE01",
       "name": "Achim Spies",
       "country": "Germany",
-      "value": 82,
+      "value": 83,
       "detail": "2026",
-      "rank": 8
+      "rank": 7
     },
     {
       "wca_id": "2015ZHUA01",
@@ -4917,12 +4917,20 @@ var STATS_DATA = {
   ],
   "longest_career": [
     {
+      "wca_id": "2003BRUC01",
+      "name": "Ron van Bruchem",
+      "country": "Netherlands",
+      "value": 8518,
+      "detail": "2003-08-23 to 2026-12-18",
+      "rank": 1
+    },
+    {
       "wca_id": "2003VAND01",
       "name": "Lars Vandenbergh",
       "country": "Belgium",
       "value": 8498,
       "detail": "2003-08-23 to 2026-11-28",
-      "rank": 1
+      "rank": 2
     },
     {
       "wca_id": "2003BRAN01",
@@ -4930,7 +4938,7 @@ var STATS_DATA = {
       "country": "United States",
       "value": 8492,
       "detail": "2003-08-23 to 2026-11-22",
-      "rank": 2
+      "rank": 3
     },
     {
       "wca_id": "2003LEEJ01",
@@ -4938,14 +4946,6 @@ var STATS_DATA = {
       "country": "Australia",
       "value": 8491,
       "detail": "2003-08-23 to 2026-11-21",
-      "rank": 3
-    },
-    {
-      "wca_id": "2003BRUC01",
-      "name": "Ron van Bruchem",
-      "country": "Netherlands",
-      "value": 8488,
-      "detail": "2003-08-23 to 2026-11-18",
       "rank": 4
     },
     {
