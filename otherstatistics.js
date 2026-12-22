@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-21 14:17:36",
+  "generated_at": "2026-12-22 13:34:06",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -40,7 +40,7 @@ var STATS_DATA = {
       "wca_id": "2016PILA03",
       "name": "Ryan Pilat",
       "country": "United States",
-      "value": 1153,
+      "value": 1158,
       "rank": 6
     },
     {
@@ -54,7 +54,7 @@ var STATS_DATA = {
       "wca_id": "2016ROLZ01",
       "name": "Alwin Rölz",
       "country": "Switzerland",
-      "value": 1051,
+      "value": 1059,
       "rank": 8
     },
     {
@@ -510,7 +510,7 @@ var STATS_DATA = {
       "wca_id": "2015NICH04",
       "name": "AJ Nicholls",
       "country": "United Kingdom",
-      "value": 333,
+      "value": 334,
       "rank": 12
     },
     {
@@ -762,7 +762,7 @@ var STATS_DATA = {
       {
         "wca_id": "2017RICH02",
         "name": "Braden Richards",
-        "value": 264,
+        "value": 265,
         "rank": 7
       },
       {
@@ -912,19 +912,19 @@ var STATS_DATA = {
       {
         "wca_id": "2015NICH04",
         "name": "AJ Nicholls",
-        "value": 255,
+        "value": 256,
         "rank": 1
       },
       {
         "wca_id": "2015HAMM01",
         "name": "Billie Hammill",
-        "value": 160,
+        "value": 161,
         "rank": 2
       },
       {
         "wca_id": "2018CAMP17",
         "name": "Bella Campbell",
-        "value": 145,
+        "value": 146,
         "rank": 3
       },
       {
@@ -942,7 +942,7 @@ var STATS_DATA = {
       {
         "wca_id": "2010CHAN20",
         "name": "Nevins Chan Pak Hoong (陈百鸿)",
-        "value": 120,
+        "value": 121,
         "rank": 6
       },
       {
@@ -954,7 +954,7 @@ var STATS_DATA = {
       {
         "wca_id": "2018STOK01",
         "name": "Ben Stokes",
-        "value": 117,
+        "value": 118,
         "rank": 8
       },
       {
@@ -974,13 +974,13 @@ var STATS_DATA = {
       {
         "wca_id": "2012REYE04",
         "name": "Niño Francis S. Reyes",
-        "value": 234,
+        "value": 236,
         "rank": 1
       },
       {
         "wca_id": "2015YOSH01",
         "name": "Yuji Yoshida",
-        "value": 219,
+        "value": 221,
         "rank": 2
       },
       {
@@ -1002,27 +1002,27 @@ var STATS_DATA = {
         "rank": 5
       },
       {
-        "wca_id": "2022CAPI02",
-        "name": "Kyle Capiral",
-        "value": 110,
+        "wca_id": "2022PRIN09",
+        "name": "Zoei Principe",
+        "value": 111,
         "rank": 6
       },
       {
-        "wca_id": "2022PRIN09",
-        "name": "Zoei Principe",
+        "wca_id": "2022CAPI02",
+        "name": "Kyle Capiral",
         "value": 110,
-        "rank": 6
+        "rank": 7
       },
       {
         "wca_id": "2022PRIN08",
         "name": "Zian Principe",
-        "value": 109,
-        "rank": 8
+        "value": 110,
+        "rank": 7
       },
       {
         "wca_id": "2023MAGA09",
         "name": "Juan Miguel Y. Magallanes",
-        "value": 103,
+        "value": 105,
         "rank": 9
       },
       {
@@ -1426,7 +1426,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016DONO02",
         "name": "Orion Donovan",
-        "value": 91,
+        "value": 92,
         "rank": 4
       },
       {
@@ -1442,16 +1442,16 @@ var STATS_DATA = {
         "rank": 6
       },
       {
-        "wca_id": "2016PATT02",
-        "name": "Nicholas Patterson",
+        "wca_id": "2014MUTC01",
+        "name": "Alex Mutch",
         "value": 85,
         "rank": 7
       },
       {
-        "wca_id": "2014MUTC01",
-        "name": "Alex Mutch",
-        "value": 84,
-        "rank": 8
+        "wca_id": "2016PATT02",
+        "name": "Nicholas Patterson",
+        "value": 85,
+        "rank": 7
       },
       {
         "wca_id": "2015XION03",
@@ -1532,49 +1532,49 @@ var STATS_DATA = {
       {
         "wca_id": "2014PETE03",
         "name": "Tobias Peter",
-        "value": 155,
+        "value": 156,
         "rank": 1
       },
       {
         "wca_id": "2013PAPA01",
         "name": "Ioannis Papadopoulos",
-        "value": 136,
+        "value": 137,
         "rank": 2
       },
       {
         "wca_id": "2016HOUG01",
         "name": "Levin Houghton",
-        "value": 124,
+        "value": 125,
         "rank": 3
       },
       {
         "wca_id": "2016HOUG03",
         "name": "Daniel Houghton",
-        "value": 107,
+        "value": 108,
         "rank": 4
       },
       {
         "wca_id": "2011GRIT01",
         "name": "Oleg Gritsenko",
-        "value": 101,
+        "value": 102,
         "rank": 5
       },
       {
         "wca_id": "2019PASQ01",
         "name": "Mattia Pasquini",
-        "value": 101,
+        "value": 102,
         "rank": 5
       },
       {
         "wca_id": "2017MINA04",
         "name": "Hannah Minas",
-        "value": 99,
+        "value": 100,
         "rank": 7
       },
       {
         "wca_id": "2019KONI03",
         "name": "Flurin König",
-        "value": 86,
+        "value": 87,
         "rank": 8
       },
       {
@@ -1586,7 +1586,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016ROLZ01",
         "name": "Alwin Rölz",
-        "value": 76,
+        "value": 77,
         "rank": 10
       }
     ],
@@ -1848,7 +1848,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016CHAR01",
         "name": "Jonathan Charlesworth",
-        "value": 129,
+        "value": 130,
         "rank": 2
       },
       {
@@ -1864,16 +1864,16 @@ var STATS_DATA = {
         "rank": 4
       },
       {
-        "wca_id": "2016HOBB01",
-        "name": "Emmet Hobbs",
-        "value": 116,
+        "wca_id": "2019SMIT36",
+        "name": "AJ Smith",
+        "value": 117,
         "rank": 5
       },
       {
-        "wca_id": "2019SMIT36",
-        "name": "AJ Smith",
+        "wca_id": "2016HOBB01",
+        "name": "Emmet Hobbs",
         "value": 116,
-        "rank": 5
+        "rank": 6
       },
       {
         "wca_id": "2016JARM01",
@@ -1894,9 +1894,9 @@ var STATS_DATA = {
         "rank": 9
       },
       {
-        "wca_id": "2018COOK04",
-        "name": "John Cook",
-        "value": 105,
+        "wca_id": "2021FOST01",
+        "name": "Jaxon Foster",
+        "value": 106,
         "rank": 10
       }
     ],
@@ -3516,7 +3516,7 @@ var STATS_DATA = {
       {
         "wca_id": "2014BENA03",
         "name": "Sebastiano Benato",
-        "value": 52,
+        "value": 53,
         "rank": 1
       },
       {
@@ -3534,26 +3534,26 @@ var STATS_DATA = {
       {
         "wca_id": "2014CABR05",
         "name": "Ernesto Cabrera",
-        "value": 45,
+        "value": 46,
         "rank": 4
-      },
-      {
-        "wca_id": "2015DIAN02",
-        "name": "Agustín Diano",
-        "value": 37,
-        "rank": 5
       },
       {
         "wca_id": "2016HAMB02",
         "name": "Brian Hambeck",
-        "value": 37,
+        "value": 38,
         "rank": 5
       },
       {
         "wca_id": "2015PINT04",
         "name": "Irene Pinto",
-        "value": 36,
-        "rank": 7
+        "value": 37,
+        "rank": 6
+      },
+      {
+        "wca_id": "2015DIAN02",
+        "name": "Agustín Diano",
+        "value": 37,
+        "rank": 6
       },
       {
         "wca_id": "2013RODR11",
@@ -3564,14 +3564,14 @@ var STATS_DATA = {
       {
         "wca_id": "2019GALV10",
         "name": "Víctor Gálvez",
-        "value": 31,
-        "rank": 9
+        "value": 32,
+        "rank": 8
       },
       {
-        "wca_id": "2022RUIZ03",
-        "name": "Felipe Santamaría Ruiz",
+        "wca_id": "2021MONS01",
+        "name": "Xabier Monsalve",
         "value": 31,
-        "rank": 9
+        "rank": 10
       }
     ],
     "Latvia": [
