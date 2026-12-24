@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-23 13:08:16",
+  "generated_at": "2026-12-24 13:18:49",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -361,21 +361,21 @@ var STATS_DATA = {
       "wca_id": "2013WALL03",
       "name": "Daniel Wallin",
       "country": "Sweden",
-      "value": 25787,
+      "value": 25790,
       "rank": 1
     },
     {
       "wca_id": "2010RONK01",
       "name": "Niko Ronkainen",
       "country": "Finland",
-      "value": 25388,
+      "value": 25391,
       "rank": 2
     },
     {
       "wca_id": "2013ROGA02",
       "name": "Przemysław Rogalski",
       "country": "Poland",
-      "value": 23358,
+      "value": 23361,
       "rank": 3
     },
     {
@@ -410,7 +410,7 @@ var STATS_DATA = {
       "wca_id": "2010BENT01",
       "name": "Jan Bentlage",
       "country": "Germany",
-      "value": 20391,
+      "value": 20394,
       "rank": 8
     },
     {
@@ -424,7 +424,7 @@ var STATS_DATA = {
       "wca_id": "2008AURO01",
       "name": "Sébastien Auroux",
       "country": "Germany",
-      "value": 19165,
+      "value": 19168,
       "rank": 10
     }
   ],
@@ -433,14 +433,14 @@ var STATS_DATA = {
       "wca_id": "2020DWOR01",
       "name": "Kacper Paweł Dworak",
       "country": "Poland",
-      "value": 433,
+      "value": 434,
       "rank": 1
     },
     {
       "wca_id": "2013ROGA02",
       "name": "Przemysław Rogalski",
       "country": "Poland",
-      "value": 427,
+      "value": 428,
       "rank": 2
     },
     {
@@ -461,14 +461,14 @@ var STATS_DATA = {
       "wca_id": "2013WALL03",
       "name": "Daniel Wallin",
       "country": "Sweden",
-      "value": 379,
+      "value": 380,
       "rank": 5
     },
     {
       "wca_id": "2009ZHEN11",
       "name": "Ming Zheng (郑鸣)",
       "country": "China",
-      "value": 372,
+      "value": 374,
       "rank": 6
     },
     {
@@ -482,14 +482,14 @@ var STATS_DATA = {
       "wca_id": "2013MART03",
       "name": "Chris Martin",
       "country": "United States",
-      "value": 360,
+      "value": 361,
       "rank": 8
     },
     {
       "wca_id": "2010GRAC02",
       "name": "Fabio Bini Graciose",
       "country": "Brazil",
-      "value": 357,
+      "value": 358,
       "rank": 9
     },
     {
@@ -503,7 +503,7 @@ var STATS_DATA = {
       "wca_id": "2010RONK01",
       "name": "Niko Ronkainen",
       "country": "Finland",
-      "value": 344,
+      "value": 345,
       "rank": 11
     },
     {
@@ -694,13 +694,13 @@ var STATS_DATA = {
       {
         "wca_id": "2016SANT66",
         "name": "João Vinícius Santos",
-        "value": 91,
+        "value": 92,
         "rank": 6
       },
       {
         "wca_id": "2017NOVA05",
         "name": "João Luiz Melo Novaes",
-        "value": 89,
+        "value": 90,
         "rank": 7
       },
       {
@@ -850,7 +850,7 @@ var STATS_DATA = {
       {
         "wca_id": "2009ZHEN11",
         "name": "Ming Zheng (郑鸣)",
-        "value": 282,
+        "value": 283,
         "rank": 1
       },
       {
@@ -874,14 +874,14 @@ var STATS_DATA = {
       {
         "wca_id": "2010HONG07",
         "name": "Xusheng Hong (洪旭升)",
-        "value": 128,
+        "value": 129,
         "rank": 5
       },
       {
         "wca_id": "2012PANJ02",
         "name": "Jack Pan (潘杰康)",
         "value": 128,
-        "rank": 5
+        "rank": 6
       },
       {
         "wca_id": "2013SUNY02",
@@ -1716,16 +1716,16 @@ var STATS_DATA = {
     ],
     "India": [
       {
-        "wca_id": "2012MADA01",
-        "name": "Vivek Prasad Mada",
-        "value": 140,
+        "wca_id": "2013GHOD01",
+        "name": "Abhijeet Ghodgaonkar (अभिजीत घोडगावकर)",
+        "value": 141,
         "rank": 1
       },
       {
-        "wca_id": "2013GHOD01",
-        "name": "Abhijeet Ghodgaonkar (अभिजीत घोडगावकर)",
+        "wca_id": "2012MADA01",
+        "name": "Vivek Prasad Mada",
         "value": 140,
-        "rank": 1
+        "rank": 2
       },
       {
         "wca_id": "2011KUMA01",
@@ -1748,7 +1748,7 @@ var STATS_DATA = {
       {
         "wca_id": "2017BACH09",
         "name": "Gaurav Bachani",
-        "value": 112,
+        "value": 113,
         "rank": 6
       },
       {
@@ -2870,13 +2870,13 @@ var STATS_DATA = {
       {
         "wca_id": "2010SYAH03",
         "name": "Muhammad Syahmi",
-        "value": 62,
+        "value": 63,
         "rank": 7
       },
       {
         "wca_id": "2018KRIS28",
         "name": "Sri Ganesh Krishna",
-        "value": 60,
+        "value": 61,
         "rank": 8
       },
       {
@@ -4992,8 +4992,8 @@ var STATS_DATA = {
       "wca_id": "2004ROND01",
       "name": "Thomas Rond",
       "country": "United States",
-      "value": 8278,
-      "detail": "2004-01-24 to 2026-09-23",
+      "value": 8365,
+      "detail": "2004-01-24 to 2026-12-19",
       "rank": 10
     }
   ]
