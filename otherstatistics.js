@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-24 13:18:49",
+  "generated_at": "2026-12-25 13:04:45",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -892,7 +892,7 @@ var STATS_DATA = {
       {
         "wca_id": "2017WANY29",
         "name": "Yifan Wang (王逸帆)",
-        "value": 117,
+        "value": 118,
         "rank": 8
       },
       {
