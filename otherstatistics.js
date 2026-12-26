@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-25 13:04:45",
+  "generated_at": "2026-12-26 12:31:33",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -986,7 +986,7 @@ var STATS_DATA = {
       {
         "wca_id": "2012QUIB01",
         "name": "Louie Jay Quibote",
-        "value": 136,
+        "value": 137,
         "rank": 3
       },
       {
@@ -3950,13 +3950,13 @@ var STATS_DATA = {
       {
         "wca_id": "2016ACOS08",
         "name": "Elias Miguel Acosta Acosta",
-        "value": 42,
+        "value": 43,
         "rank": 1
       },
       {
         "wca_id": "2016RIVE01",
         "name": "Gustavo Riveiro",
-        "value": 41,
+        "value": 42,
         "rank": 2
       },
       {
@@ -4330,50 +4330,50 @@ var STATS_DATA = {
       {
         "wca_id": "2017RODR51",
         "name": "Christian Rodríguez",
-        "value": 33,
+        "value": 34,
         "rank": 1
       },
       {
         "wca_id": "2017RODR53",
         "name": "Jose Daniel Solano Rodríguez",
-        "value": 28,
+        "value": 29,
         "rank": 2
       },
       {
         "wca_id": "2017CABR11",
         "name": "Andrés Hernández Cabrera",
-        "value": 23,
+        "value": 24,
         "rank": 3
       },
       {
         "wca_id": "2017TREJ03",
         "name": "Kyle McDonald Trejos",
-        "value": 23,
+        "value": 24,
         "rank": 3
       },
       {
         "wca_id": "2018AGUI06",
         "name": "Jason Conejo Aguilar",
-        "value": 23,
+        "value": 24,
         "rank": 3
       },
       {
         "wca_id": "2017POVE02",
         "name": "Dagne Poveda",
-        "value": 22,
+        "value": 23,
         "rank": 6
       },
       {
         "wca_id": "2017POMA02",
         "name": "Sebastián Herrera Pomares",
-        "value": 21,
+        "value": 22,
         "rank": 7
       },
       {
         "wca_id": "2018PONC02",
         "name": "Andres Sanchez Ponce",
         "value": 21,
-        "rank": 7
+        "rank": 8
       },
       {
         "wca_id": "2017LIAN32",
