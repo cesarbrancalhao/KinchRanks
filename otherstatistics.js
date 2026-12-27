@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-26 12:31:33",
+  "generated_at": "2026-12-27 12:44:46",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -468,7 +468,7 @@ var STATS_DATA = {
       "wca_id": "2009ZHEN11",
       "name": "Ming Zheng (郑鸣)",
       "country": "China",
-      "value": 374,
+      "value": 375,
       "rank": 6
     },
     {
@@ -750,7 +750,7 @@ var STATS_DATA = {
       {
         "wca_id": "2014CHIC01",
         "name": "Chris Chi",
-        "value": 288,
+        "value": 289,
         "rank": 5
       },
       {
@@ -850,7 +850,7 @@ var STATS_DATA = {
       {
         "wca_id": "2009ZHEN11",
         "name": "Ming Zheng (郑鸣)",
-        "value": 283,
+        "value": 284,
         "rank": 1
       },
       {
@@ -896,16 +896,16 @@ var STATS_DATA = {
         "rank": 8
       },
       {
-        "wca_id": "2007YUNQ01",
-        "name": "Yunqi Ouyang (欧阳韵奇)",
-        "value": 109,
+        "wca_id": "2017CHEN36",
+        "name": "Xinyun Chen (陈新运)",
+        "value": 110,
         "rank": 9
       },
       {
-        "wca_id": "2017CHEN36",
-        "name": "Xinyun Chen (陈新运)",
+        "wca_id": "2007YUNQ01",
+        "name": "Yunqi Ouyang (欧阳韵奇)",
         "value": 109,
-        "rank": 9
+        "rank": 10
       }
     ],
     "United Kingdom": [
@@ -1742,7 +1742,7 @@ var STATS_DATA = {
       {
         "wca_id": "2014KANN02",
         "name": "Arun Kannan",
-        "value": 115,
+        "value": 116,
         "rank": 5
       },
       {
@@ -2090,7 +2090,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016SANC08",
         "name": "Joseph Daniel Blas Sanchez",
-        "value": 115,
+        "value": 116,
         "rank": 1
       },
       {
@@ -2102,19 +2102,19 @@ var STATS_DATA = {
       {
         "wca_id": "2015TERR01",
         "name": "Fabricio Andrés Yañez Terrazas",
-        "value": 84,
+        "value": 85,
         "rank": 3
       },
       {
         "wca_id": "2017PINT05",
         "name": "Josias Milan Sirpa Pinto",
-        "value": 81,
+        "value": 82,
         "rank": 4
       },
       {
         "wca_id": "2015CAND01",
         "name": "Daniel Delgado Candia",
-        "value": 69,
+        "value": 70,
         "rank": 5
       },
       {
@@ -2126,7 +2126,7 @@ var STATS_DATA = {
       {
         "wca_id": "2021LUIZ01",
         "name": "Jhersson Cabezas Luizaga",
-        "value": 57,
+        "value": 58,
         "rank": 7
       },
       {
@@ -2144,7 +2144,7 @@ var STATS_DATA = {
       {
         "wca_id": "2018SUAR04",
         "name": "Antonio Adorno Suarez",
-        "value": 53,
+        "value": 54,
         "rank": 10
       }
     ],
@@ -4044,55 +4044,55 @@ var STATS_DATA = {
       {
         "wca_id": "2015HENR02",
         "name": "Luis Alonso Inestroza Henriquez",
-        "value": 40,
-        "rank": 2
+        "value": 41,
+        "rank": 1
       },
       {
         "wca_id": "2016GALV07",
         "name": "Edgardo Gálvez",
-        "value": 30,
+        "value": 31,
         "rank": 3
       },
       {
         "wca_id": "2015JIME10",
         "name": "José Enrique Jiménez",
-        "value": 29,
+        "value": 30,
         "rank": 4
       },
       {
         "wca_id": "2017CANE02",
         "name": "Isai Oswaldo Gonzalez Canessa",
-        "value": 28,
+        "value": 29,
         "rank": 5
       },
       {
         "wca_id": "2015RAMI14",
         "name": "Samuel Cuellar Ramirez",
-        "value": 25,
+        "value": 26,
         "rank": 6
       },
       {
         "wca_id": "2016GALV06",
         "name": "David Gálvez",
-        "value": 25,
+        "value": 26,
         "rank": 6
       },
       {
         "wca_id": "2017BOLA03",
         "name": "Dennis Bolaños",
-        "value": 25,
+        "value": 26,
         "rank": 6
       },
       {
         "wca_id": "2018PORT11",
         "name": "Javier Portillo",
-        "value": 25,
+        "value": 26,
         "rank": 6
       },
       {
         "wca_id": "2021HERN01",
         "name": "Elvis Isaí Rosales Hernández",
-        "value": 24,
+        "value": 25,
         "rank": 10
       }
     ],
@@ -4910,7 +4910,7 @@ var STATS_DATA = {
       "wca_id": "2022ROGE05",
       "name": "Eli Rogers",
       "country": "United States",
-      "value": 73,
+      "value": 74,
       "detail": "2026",
       "rank": 10
     }
