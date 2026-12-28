@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-27 12:44:46",
+  "generated_at": "2026-12-28 15:38:28",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -68,7 +68,7 @@ var STATS_DATA = {
       "wca_id": "2010RONK01",
       "name": "Niko Ronkainen",
       "country": "Finland",
-      "value": 925,
+      "value": 932,
       "rank": 10
     }
   ],
@@ -368,7 +368,7 @@ var STATS_DATA = {
       "wca_id": "2010RONK01",
       "name": "Niko Ronkainen",
       "country": "Finland",
-      "value": 25391,
+      "value": 25499,
       "rank": 2
     },
     {
@@ -396,7 +396,7 @@ var STATS_DATA = {
       "wca_id": "2011EDUA01",
       "name": "Eduard Esteban García Domínguez",
       "country": "Colombia",
-      "value": 20531,
+      "value": 20561,
       "rank": 6
     },
     {
@@ -417,7 +417,7 @@ var STATS_DATA = {
       "wca_id": "2010ROSE03",
       "name": "Dennis Rosero",
       "country": "Colombia",
-      "value": 19929,
+      "value": 19969,
       "rank": 9
     },
     {
@@ -447,14 +447,14 @@ var STATS_DATA = {
       "wca_id": "2010ROSE03",
       "name": "Dennis Rosero",
       "country": "Colombia",
-      "value": 421,
+      "value": 422,
       "rank": 3
     },
     {
       "wca_id": "2011EDUA01",
       "name": "Eduard Esteban García Domínguez",
       "country": "Colombia",
-      "value": 418,
+      "value": 419,
       "rank": 4
     },
     {
@@ -468,7 +468,7 @@ var STATS_DATA = {
       "wca_id": "2009ZHEN11",
       "name": "Ming Zheng (郑鸣)",
       "country": "China",
-      "value": 375,
+      "value": 376,
       "rank": 6
     },
     {
@@ -496,14 +496,14 @@ var STATS_DATA = {
       "wca_id": "2009PROV01",
       "name": "Matteo Provasi",
       "country": "Italy",
-      "value": 354,
+      "value": 355,
       "rank": 10
     },
     {
       "wca_id": "2010RONK01",
       "name": "Niko Ronkainen",
       "country": "Finland",
-      "value": 345,
+      "value": 346,
       "rank": 11
     },
     {
@@ -524,7 +524,7 @@ var STATS_DATA = {
       "wca_id": "2015ZHUA01",
       "name": "Glen Goh Wee Zhuan (吴洧全)",
       "country": "Singapore",
-      "value": 309,
+      "value": 310,
       "rank": 14
     },
     {
@@ -540,13 +540,13 @@ var STATS_DATA = {
       {
         "wca_id": "2010ROSE03",
         "name": "Dennis Rosero",
-        "value": 397,
+        "value": 398,
         "rank": 1
       },
       {
         "wca_id": "2011EDUA01",
         "name": "Eduard Esteban García Domínguez",
-        "value": 389,
+        "value": 390,
         "rank": 2
       },
       {
@@ -576,7 +576,7 @@ var STATS_DATA = {
       {
         "wca_id": "2014GUER06",
         "name": "David Stiven Benitez Guerra",
-        "value": 160,
+        "value": 161,
         "rank": 7
       },
       {
@@ -588,13 +588,13 @@ var STATS_DATA = {
       {
         "wca_id": "2018PERE37",
         "name": "Francia Perez",
-        "value": 136,
+        "value": 137,
         "rank": 9
       },
       {
         "wca_id": "2023RODR80",
         "name": "Axel Juan Pablo Moreno Rodriguez",
-        "value": 135,
+        "value": 136,
         "rank": 10
       }
     ],
@@ -850,13 +850,13 @@ var STATS_DATA = {
       {
         "wca_id": "2009ZHEN11",
         "name": "Ming Zheng (郑鸣)",
-        "value": 284,
+        "value": 285,
         "rank": 1
       },
       {
         "wca_id": "2009CHAN04",
         "name": "Fangyuan Chang (常方圆)",
-        "value": 189,
+        "value": 190,
         "rank": 2
       },
       {
@@ -868,7 +868,7 @@ var STATS_DATA = {
       {
         "wca_id": "2010WANG53",
         "name": "Jiayu Wang (王佳宇)",
-        "value": 136,
+        "value": 137,
         "rank": 4
       },
       {
@@ -880,25 +880,25 @@ var STATS_DATA = {
       {
         "wca_id": "2012PANJ02",
         "name": "Jack Pan (潘杰康)",
-        "value": 128,
-        "rank": 6
+        "value": 129,
+        "rank": 5
       },
       {
         "wca_id": "2013SUNY02",
         "name": "Yongtao Sun (孙永涛)",
-        "value": 123,
+        "value": 124,
         "rank": 7
       },
       {
         "wca_id": "2017WANY29",
         "name": "Yifan Wang (王逸帆)",
-        "value": 118,
+        "value": 119,
         "rank": 8
       },
       {
         "wca_id": "2017CHEN36",
         "name": "Xinyun Chen (陈新运)",
-        "value": 110,
+        "value": 111,
         "rank": 9
       },
       {
@@ -1098,13 +1098,13 @@ var STATS_DATA = {
       {
         "wca_id": "2010RONK01",
         "name": "Niko Ronkainen",
-        "value": 196,
+        "value": 197,
         "rank": 1
       },
       {
         "wca_id": "2012RONK01",
         "name": "Tomi Ronkainen",
-        "value": 144,
+        "value": 145,
         "rank": 2
       },
       {
@@ -1122,13 +1122,13 @@ var STATS_DATA = {
       {
         "wca_id": "2018KINN05",
         "name": "Urho Kinnunen",
-        "value": 97,
+        "value": 98,
         "rank": 5
       },
       {
         "wca_id": "2021LEMP01",
         "name": "Luukas Lempinen",
-        "value": 93,
+        "value": 94,
         "rank": 6
       },
       {
@@ -1140,13 +1140,13 @@ var STATS_DATA = {
       {
         "wca_id": "2022ALAN02",
         "name": "Leo Alanen",
-        "value": 70,
+        "value": 71,
         "rank": 8
       },
       {
         "wca_id": "2022SALA09",
         "name": "Aarni Salakari",
-        "value": 68,
+        "value": 69,
         "rank": 9
       },
       {
@@ -1594,55 +1594,55 @@ var STATS_DATA = {
       {
         "wca_id": "2006LINC01",
         "name": "Chia-Leo Lin (林珈樂)",
-        "value": 154,
+        "value": 155,
         "rank": 1
       },
       {
         "wca_id": "2012CHON03",
         "name": "Chao-Che Chung (鍾肇哲)",
-        "value": 140,
+        "value": 141,
         "rank": 2
       },
       {
         "wca_id": "2006TSAI03",
         "name": "Yueh-Lin Tsai (蔡岳霖)",
-        "value": 120,
+        "value": 121,
         "rank": 3
       },
       {
         "wca_id": "2012LUOS01",
         "name": "Shu-Yii Luo (駱書翊)",
-        "value": 105,
+        "value": 106,
         "rank": 4
       },
       {
         "wca_id": "2010WUIF01",
         "name": "Yi-Fan Wu (吳亦凡)",
-        "value": 101,
+        "value": 102,
         "rank": 5
       },
       {
         "wca_id": "2013CHAN09",
         "name": "Yu-Hsuan Chang (張祐瑄)",
-        "value": 96,
+        "value": 97,
         "rank": 6
       },
       {
         "wca_id": "2011LIUR02",
         "name": "Rui-Jun Liu (劉睿鈞)",
-        "value": 93,
+        "value": 94,
         "rank": 7
       },
       {
         "wca_id": "2011JHAN01",
         "name": "Shun-Hsin Chang (張舜欣)",
-        "value": 92,
+        "value": 93,
         "rank": 8
       },
       {
         "wca_id": "2012HUAN12",
         "name": "Ping-Yueh Huang (黃品越)",
-        "value": 88,
+        "value": 89,
         "rank": 9
       },
       {
@@ -2334,6 +2334,68 @@ var STATS_DATA = {
         "rank": 10
       }
     ],
+    "Thailand": [
+      {
+        "wca_id": "2009SUPC01",
+        "name": "Anukun Supcharoenkun (อนุกูล ทรัพย์เจริญกุล)",
+        "value": 103,
+        "rank": 1
+      },
+      {
+        "wca_id": "2009KONV01",
+        "name": "Asia Konvittayayotin (เอเชีย กรวิทยโยธิน)",
+        "value": 96,
+        "rank": 2
+      },
+      {
+        "wca_id": "2011MAHT02",
+        "name": "Natthaphat Mahtani (ณัฐภัทร จี มาทานี)",
+        "value": 89,
+        "rank": 3
+      },
+      {
+        "wca_id": "2017RAKS01",
+        "name": "Aris Raksamani (อริศม์ รักษมณี)",
+        "value": 80,
+        "rank": 4
+      },
+      {
+        "wca_id": "2018PARI07",
+        "name": "Parist Pariyakanok (พริษฐ์ ปริยกนก)",
+        "value": 80,
+        "rank": 4
+      },
+      {
+        "wca_id": "2009CHAI01",
+        "name": "Tanai Chaikraveephand (ธนัย ชัยกระวีพันธ์)",
+        "value": 66,
+        "rank": 6
+      },
+      {
+        "wca_id": "2023CHAI02",
+        "name": "Anawin Chaichana (อนาวิล ชัยชนะ)",
+        "value": 62,
+        "rank": 7
+      },
+      {
+        "wca_id": "2023TANG15",
+        "name": "Enoch Tangprasittipol",
+        "value": 53,
+        "rank": 8
+      },
+      {
+        "wca_id": "2023RUNG01",
+        "name": "Phumiphat Rungvichaniwat (ภูมิพัฒน์ รุ่งวิชานิวัฒน์)",
+        "value": 50,
+        "rank": 9
+      },
+      {
+        "wca_id": "2018PRON02",
+        "name": "Phakinthorn Pronmongkolsuk (ภคินธร พรมงคลสุข)",
+        "value": 48,
+        "rank": 10
+      }
+    ],
     "Singapore": [
       {
         "wca_id": "2012JIET01",
@@ -2393,68 +2455,6 @@ var STATS_DATA = {
         "wca_id": "2019BANG01",
         "name": "Andrew Tan Jing Bang",
         "value": 61,
-        "rank": 10
-      }
-    ],
-    "Thailand": [
-      {
-        "wca_id": "2009SUPC01",
-        "name": "Anukun Supcharoenkun (อนุกูล ทรัพย์เจริญกุล)",
-        "value": 102,
-        "rank": 1
-      },
-      {
-        "wca_id": "2009KONV01",
-        "name": "Asia Konvittayayotin (เอเชีย กรวิทยโยธิน)",
-        "value": 95,
-        "rank": 2
-      },
-      {
-        "wca_id": "2011MAHT02",
-        "name": "Natthaphat Mahtani (ณัฐภัทร จี มาทานี)",
-        "value": 88,
-        "rank": 3
-      },
-      {
-        "wca_id": "2017RAKS01",
-        "name": "Aris Raksamani (อริศม์ รักษมณี)",
-        "value": 79,
-        "rank": 4
-      },
-      {
-        "wca_id": "2018PARI07",
-        "name": "Parist Pariyakanok (พริษฐ์ ปริยกนก)",
-        "value": 79,
-        "rank": 4
-      },
-      {
-        "wca_id": "2009CHAI01",
-        "name": "Tanai Chaikraveephand (ธนัย ชัยกระวีพันธ์)",
-        "value": 65,
-        "rank": 6
-      },
-      {
-        "wca_id": "2023CHAI02",
-        "name": "Anawin Chaichana (อนาวิล ชัยชนะ)",
-        "value": 61,
-        "rank": 7
-      },
-      {
-        "wca_id": "2023TANG15",
-        "name": "Enoch Tangprasittipol",
-        "value": 52,
-        "rank": 8
-      },
-      {
-        "wca_id": "2023RUNG01",
-        "name": "Phumiphat Rungvichaniwat (ภูมิพัฒน์ รุ่งวิชานิวัฒน์)",
-        "value": 50,
-        "rank": 9
-      },
-      {
-        "wca_id": "2018PRON02",
-        "name": "Phakinthorn Pronmongkolsuk (ภคินธร พรมงคลสุข)",
-        "value": 48,
         "rank": 10
       }
     ],
@@ -2864,19 +2864,19 @@ var STATS_DATA = {
       {
         "wca_id": "2016DICK03",
         "name": "Eng Dickson (黄迪胜)",
-        "value": 65,
+        "value": 66,
         "rank": 6
       },
       {
         "wca_id": "2010SYAH03",
         "name": "Muhammad Syahmi",
-        "value": 63,
+        "value": 64,
         "rank": 7
       },
       {
         "wca_id": "2018KRIS28",
         "name": "Sri Ganesh Krishna",
-        "value": 61,
+        "value": 62,
         "rank": 8
       },
       {
@@ -4552,56 +4552,56 @@ var STATS_DATA = {
       {
         "wca_id": "2014PONG01",
         "name": "Tsang Hon Pong (曾漢邦)",
-        "value": 28,
+        "value": 29,
         "rank": 2
-      },
-      {
-        "wca_id": "2008CHIN01",
-        "name": "Leung Yu Ching (梁宇正)",
-        "value": 27,
-        "rank": 3
       },
       {
         "wca_id": "2009KITM01",
         "name": "Mok Man Kit (莫文傑)",
-        "value": 27,
-        "rank": 3
-      },
-      {
-        "wca_id": "2010YINF01",
-        "name": "Fung Hoi Yin (馮凱賢)",
-        "value": 27,
+        "value": 28,
         "rank": 3
       },
       {
         "wca_id": "2015SUMT01",
         "name": "Timothy Kong Wing Sum (江永琛)",
-        "value": 27,
+        "value": 28,
         "rank": 3
       },
       {
-        "wca_id": "2007HOHU01",
-        "name": "Hui Hing Ho (許鑫豪)",
-        "value": 22,
-        "rank": 7
+        "wca_id": "2008CHIN01",
+        "name": "Leung Yu Ching (梁宇正)",
+        "value": 27,
+        "rank": 5
+      },
+      {
+        "wca_id": "2010YINF01",
+        "name": "Fung Hoi Yin (馮凱賢)",
+        "value": 27,
+        "rank": 5
       },
       {
         "wca_id": "2012YINW01",
         "name": "Wu Chun Yin (胡俊賢)",
-        "value": 22,
-        "rank": 7
-      },
-      {
-        "wca_id": "2015LEON02",
-        "name": "Ivan Li Ka Leong (李嘉亮)",
-        "value": 22,
+        "value": 23,
         "rank": 7
       },
       {
         "wca_id": "2016HINS02",
         "name": "Shek Ho Hin (石灝軒)",
-        "value": 22,
+        "value": 23,
         "rank": 7
+      },
+      {
+        "wca_id": "2007HOHU01",
+        "name": "Hui Hing Ho (許鑫豪)",
+        "value": 22,
+        "rank": 9
+      },
+      {
+        "wca_id": "2015LEON02",
+        "name": "Ivan Li Ka Leong (李嘉亮)",
+        "value": 22,
+        "rank": 9
       }
     ],
     "Vietnam": [
