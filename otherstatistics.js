@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-28 15:38:28",
+  "generated_at": "2026-12-29 14:36:21",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -26,7 +26,7 @@ var STATS_DATA = {
       "wca_id": "2009LIUE01",
       "name": "Evan Liu",
       "country": "United States",
-      "value": 1465,
+      "value": 1468,
       "rank": 4
     },
     {
@@ -40,7 +40,7 @@ var STATS_DATA = {
       "wca_id": "2016PILA03",
       "name": "Ryan Pilat",
       "country": "United States",
-      "value": 1161,
+      "value": 1166,
       "rank": 6
     },
     {
@@ -54,7 +54,7 @@ var STATS_DATA = {
       "wca_id": "2016ROLZ01",
       "name": "Alwin Rölz",
       "country": "Switzerland",
-      "value": 1059,
+      "value": 1064,
       "rank": 8
     },
     {
@@ -382,7 +382,7 @@ var STATS_DATA = {
       "wca_id": "2009LIUE01",
       "name": "Evan Liu",
       "country": "United States",
-      "value": 21533,
+      "value": 21619,
       "rank": 4
     },
     {
@@ -475,7 +475,7 @@ var STATS_DATA = {
       "wca_id": "2009LIUE01",
       "name": "Evan Liu",
       "country": "United States",
-      "value": 368,
+      "value": 369,
       "rank": 7
     },
     {
@@ -732,7 +732,7 @@ var STATS_DATA = {
       {
         "wca_id": "2009LIUE01",
         "name": "Evan Liu",
-        "value": 323,
+        "value": 324,
         "rank": 2
       },
       {
@@ -1668,7 +1668,7 @@ var STATS_DATA = {
       {
         "wca_id": "2016KRAF01",
         "name": "Noah Kraft",
-        "value": 134,
+        "value": 135,
         "rank": 3
       },
       {
@@ -4883,20 +4883,20 @@ var STATS_DATA = {
       "rank": 6
     },
     {
+      "wca_id": "2021SPIE01",
+      "name": "Achim Spies",
+      "country": "Germany",
+      "value": 84,
+      "detail": "2026",
+      "rank": 6
+    },
+    {
       "wca_id": "2016KELL12",
       "name": "Simon Kellum",
       "country": "United States",
       "value": 83,
       "detail": "2023",
-      "rank": 7
-    },
-    {
-      "wca_id": "2021SPIE01",
-      "name": "Achim Spies",
-      "country": "Germany",
-      "value": 83,
-      "detail": "2026",
-      "rank": 7
+      "rank": 8
     },
     {
       "wca_id": "2015ZHUA01",
@@ -4917,12 +4917,28 @@ var STATS_DATA = {
   ],
   "longest_career": [
     {
+      "wca_id": "2003DENN01",
+      "name": "Ton Dennenbroek",
+      "country": "Netherlands",
+      "value": 8527,
+      "detail": "2003-08-23 to 2026-12-27",
+      "rank": 1
+    },
+    {
+      "wca_id": "2003LEEJ01",
+      "name": "Jasmine Lee",
+      "country": "Australia",
+      "value": 8523,
+      "detail": "2003-08-23 to 2026-12-23",
+      "rank": 2
+    },
+    {
       "wca_id": "2003BRUC01",
       "name": "Ron van Bruchem",
       "country": "Netherlands",
       "value": 8518,
       "detail": "2003-08-23 to 2026-12-18",
-      "rank": 1
+      "rank": 3
     },
     {
       "wca_id": "2003VAND01",
@@ -4930,7 +4946,7 @@ var STATS_DATA = {
       "country": "Belgium",
       "value": 8498,
       "detail": "2003-08-23 to 2026-11-28",
-      "rank": 2
+      "rank": 4
     },
     {
       "wca_id": "2003BRAN01",
@@ -4938,22 +4954,6 @@ var STATS_DATA = {
       "country": "United States",
       "value": 8492,
       "detail": "2003-08-23 to 2026-11-22",
-      "rank": 3
-    },
-    {
-      "wca_id": "2003LEEJ01",
-      "name": "Jasmine Lee",
-      "country": "Australia",
-      "value": 8491,
-      "detail": "2003-08-23 to 2026-11-21",
-      "rank": 4
-    },
-    {
-      "wca_id": "2003DENN01",
-      "name": "Ton Dennenbroek",
-      "country": "Netherlands",
-      "value": 8484,
-      "detail": "2003-08-23 to 2026-11-14",
       "rank": 5
     },
     {
