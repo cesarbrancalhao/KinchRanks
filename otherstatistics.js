@@ -1,5 +1,5 @@
 var STATS_DATA = {
-  "generated_at": "2026-12-29 14:36:21",
+  "generated_at": "2026-12-30 13:44:06",
   "podiums": [
     {
       "wca_id": "2013WALL03",
@@ -1904,13 +1904,13 @@ var STATS_DATA = {
       {
         "wca_id": "2012BRED01",
         "name": "Ulrik Bredland",
-        "value": 126,
+        "value": 127,
         "rank": 1
       },
       {
         "wca_id": "2015LARS04",
         "name": "Kim Roger Haraldsen",
-        "value": 102,
+        "value": 103,
         "rank": 2
       },
       {
@@ -1926,22 +1926,22 @@ var STATS_DATA = {
         "rank": 4
       },
       {
+        "wca_id": "2016NILS03",
+        "name": "Filip Nilsen",
+        "value": 82,
+        "rank": 5
+      },
+      {
         "wca_id": "2021ELIA01",
         "name": "Niklas Aasen Eliasson",
         "value": 82,
         "rank": 5
       },
       {
-        "wca_id": "2016NILS03",
-        "name": "Filip Nilsen",
-        "value": 81,
-        "rank": 6
-      },
-      {
         "wca_id": "2018FOLD01",
         "name": "Lars Johan Folde",
         "value": 81,
-        "rank": 6
+        "rank": 7
       },
       {
         "wca_id": "2018BRUU01",
